@@ -1,0 +1,2 @@
+select max(sal) as 'max salary'
+from emp
