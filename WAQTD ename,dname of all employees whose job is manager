@@ -1,0 +1,4 @@
+selsect ename,dname
+from emp e join dept d
+on e.empid=d.empid
+where job='manager';
